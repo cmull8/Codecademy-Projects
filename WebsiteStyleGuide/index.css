@@ -1,0 +1,81 @@
+body {
+    margin-left: 10%;
+    margin-right: 10%;
+}
+
+#heading {
+    font-weight: 700;
+    font-size: 26px;
+    font-family: 'BBH Bartle';
+    letter-spacing: 4px;
+}
+
+#subheading {
+    font-weight: 500;
+    font-size: 18px;
+    font-family: Arimo;
+}
+
+#paragraph {
+    font-weight: 400;
+    font-size: 14px;
+    font-family: Arimo;
+}
+
+.colors, .fonts, .styles {
+    border: 1px solid black;
+    padding: 10px;
+    margin: 10px auto;
+}
+
+.colorPanel {
+    display: inline-block;
+    text-align: center;
+    margin: 20px auto;
+    width: 32%;
+}
+
+.colorPanel.celadon {
+    background-color: #A7D49B;
+}
+
+.colorPanel.mutedTeal {
+    background-color: #92AC86;
+}
+
+.colorPanel.stoneBrown {
+    background-color: #696047;
+}
+
+.colorPanel.espresso {
+    background-color: #55251D;
+    color: white;
+}
+
+.colorPanel.darkGarnet {
+    background-color: #5A1807;
+    color: white;
+}
+
+.fontPanel {
+    display: inline-block;
+    margin: 20px auto;
+    width: 45%;
+}
+
+.fontName {
+    text-decoration: underline;
+}
+
+.roboto {
+    font-family: 'Roboto Mono';
+}
+
+.arimo {
+    font-family: Arimo;
+}
+
+.bbhBartle {
+    font-family: 'BBH Bartle';
+    letter-spacing: 4px;
+}
